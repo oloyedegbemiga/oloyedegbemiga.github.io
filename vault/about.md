@@ -10,7 +10,7 @@ What I enjoy the most is getting robots to do useful things in the real-world. I
 ## Currently
 
 - Open to full-time roles as robotics software engineer, robotics system software, robotic system integration and mechatronics.
-- Learning: model predictive control, Rust for embedded.
+- Learning: mechanical engineering, Rust for embedded.
 
 ## Experience
 
